@@ -1,195 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Medicaltech — Elena Romelli</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('er-theme')!=='night')document.documentElement.classList.add('lights')}catch(e){document.documentElement.classList.add('lights')}</script>
+<title>Medicaltech — Elena Romelli</title>
+<meta name="description" content="Redesign of a telemedicine app for patients over 60: a five-day sprint on clarity, accessibility and trust.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
-<body style="--proj:var(--c-med)">
-
-<a href="#main-content" class="skip-link">Skip to content</a>
-
-<header class="nav">
-  <a href="index.html" class="logo">elena romelli<span>.</span></a>
-  <nav class="nav-links" id="nav-links">
-    <a href="index.html#work">Work</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#contact">Contact</a>
-  </nav>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="pencil" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="9" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="3"/></filter></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="logo" href="index.html">Elena Romelli</a>
+  <ul><li><a href="index.html#work" aria-current="page">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  <button class="clock" id="clock" type="button" aria-describedby="st"><span id="time">Verona</span><span class="st" id="st"></span></button>
+  <button class="moon" id="moon" type="button" aria-label="Switch to night mode"><svg class="mo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.2A7.8 7.8 0 0 1 9.8 4.5a7.8 7.8 0 1 0 9.7 9.7z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+</div></nav>
+<main id="main">
+<header class="cs-hero wrap">
+  <a class="back lbl" href="index.html#work">← All work</a>
+  <div class="tags"><span class="lbl">Health</span><span class="lbl">UX research</span><span class="lbl">Mobile UX/UI</span></div>
+  <h1><span class="ln"><span>Medicaltech</span></span></h1>
+  <div class="rule"></div>
+  <div class="intro"><div class="subs"><p class="sub">Redesigning a telemedicine app for elderly patients.</p><p class="sub light">Making health communication simple, intuitive, and trustworthy.</p></div><span class="note" data-doodle aria-hidden="true"><svg viewBox="0 0 70 54"><path class="ln" pathLength="1" d="M66 6C40 0 14 10 12 44" style="--de:.1s"/><path class="ln" pathLength="1" d="M22 36L12 46 4 34" style="--de:.75s;--du:.25s"/></svg><span class="pen" style="--de:.5s">five days, six people</span></span></div>
+  <dl class="meta"><div><dt>Timeline</dt><dd>5-day sprint</dd></div><div><dt>Team</dt><dd>6 people</dd></div><div><dt>My role</dt><dd>UX research, wireframing, UI design</dd></div><div><dt>Users</dt><dd>Elderly users 60+</dd></div></dl>
 </header>
-
-<!-- INTRO -->
-<section class="project-intro" id="main-content">
-  <div class="project-container">
-    <a href="index.html#work" class="back-button">← Back to Work</a>
-    <div class="small-label">Health · Mobile UX</div>
-    <h1 class="project-h1">Medicaltech</h1>
-    <p class="project-subtitle">Redesigning a Telemedicine App for Elderly Patients.</p>
-    <p class="project-subtitle">Making health communication simple, intuitive, and trustworthy.</p>
-    <div class="divider"></div>
-    <div class="project-meta">
-      <div><span class="meta-label">Timeline</span><p>5-day sprint</p></div>
-      <div><span class="meta-label">Team</span><p>6 people</p></div>
-      <div><span class="meta-label">My Role</span><p>UX Research, Wireframing, UI Design</p></div>
-      <div><span class="meta-label">Users</span><p>Elderly Users 60+</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- OVERVIEW -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Overview</span>
-    <p>Medicaltech is a 5-day design sprint focused on improving the usability of a telemedicine mobile app and introducing video appointment booking. Working in a team of six, we applied the design thinking process to identify key usability issues and redesign the experience around clarity and accessibility. The result is a streamlined platform where patients can track measurements, request prescriptions, book video visits, and communicate with doctors in one simple flow.</p>
-  </div>
-</section>
-
-<!-- PROBLEM -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">The Problem</span>
-    <h2>Telemedicine wasn't working for elderly users</h2>
-    <p>The app had all the necessary features such as measurements, prescriptions, messaging, and video calls, but users over 60 struggled to complete basic tasks. Buttons were hard to find, labels were unclear, and key actions like starting a video call caused confusion.</p>
-    <p>As a result, many users preferred calling or messaging their doctor directly. The issue wasn't missing functionality, it was poor usability and misalignment with users' needs.</p>
-  </div>
-</section>
-
-<!-- RESEARCH -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Research</span>
-    <h2>Observing real users</h2>
-    <p>Together with my teammates, I ran usability tests with four elderly participants using their own medical devices. During think-aloud sessions, we observed how they tried to log in, add measurements, and contact their doctor.</p>
-    <p>We identified key insights that helped us redesign and refine the telemedicine solution:</p>
-    <ul>
-      <li>The "+" button did not clearly communicate that it could be used to add a new measurement.</li>
-      <li>The video call button set the wrong expectation, since users thought it would instantly start a call.</li>
-      <li>The login button was sometimes hidden behind the keyboard, blocking access.</li>
-      <li>When tasks became frustrating, participants fell back on calling, WhatsApp, or email instead of the app.</li>
-    </ul>
-    <p>This raised an important question:</p>
-    <p class="project-subtitle-light">How could we make the app feel as natural as sending a message on WhatsApp?</p>
-  </div>
-</section>
-
-<!-- STRATEGY -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Strategy</span>
-    <h2>Designing for clarity</h2>
-    <p>We focused on simplifying the navigation and aligning the interface with familiar mental models. Instead of floating action buttons or hidden gestures, we prioritized clear labels, explicit actions, and a communication-first flow.</p>
-
-    <div class="carousel-wrap">
-      <div class="image-grid">
-      <img src="images/medicaltech_userflow1.webp" alt="Userflow 1">
-      <img src="images/medicaltech_userflow2.webp" alt="Userflow 2">
-      <img src="images/medicaltech_userflow3.webp" alt="Userflow 3">
-    <!--</div>
-      <button class="car-arrow left" type="button" aria-label="Scroll left">&larr;</button>
-      <button class="car-arrow right" type="button" aria-label="Scroll right">&rarr;</button>
-    </div>-->
-  </div>
-</section>
-
-<!-- OUTCOME -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">The Outcome</span>
-    <h2>A simpler, more intuitive experience</h2>
-
-    <ul>
-      <li>The app now has only two clear sections: Measurements and Communication, because users only needed two core actions.</li>
-      <li>Every action became explicit, reducing hesitation and errors. The floating action button was replaced with labeled buttons and clear call-to-action areas.</li>
-      <li>The video appointment flow became step-by-step: select doctor, choose date/time, confirm, receive clear notifications.</li>
-    </ul>
-
-    <div class="carousel-wrap">
-      <div class="image-grid image-grid--4">
-      <img src="images/medicaltech_homepage.webp" alt="Redesigned homepage">
-      <img src="images/medicaltech_addmeasure.webp" alt="Add measurement step 1">
-      <img src="images/medicaltech_addmeasure2.webp" alt="Add measurement step 2">
-      <img src="images/medicaltech_prescription.webp" alt="Prescription flow">
-      <img src="images/medicaltech_bookappointment.webp" alt="Book appointment step 1">
-      <img src="images/medicaltech_bookappointment_calendar.webp" alt="Book appointment calendar">
-     <!--</div>
-      <button class="car-arrow left" type="button" aria-label="Scroll left">&larr;</button>
-      <button class="car-arrow right" type="button" aria-label="Scroll right">&rarr;</button>
-    </div>-->
-  </div>
-</section>
-
-<!-- IMPACT -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Impact</span>
-    <h2>A measurable difference</h2>
-    <div class="impact-grid">
-      <div class="impact-card">
-        <h3>Tasks completed faster</h3>
-        <p>Users completed key tasks, such as logging in, adding measurements, contacting their doctor, more quickly and with less hesitation.</p>
-      </div>
-      <div class="impact-card">
-        <h3>Major blockers removed</h3>
-        <p>Hidden buttons, unclear labels, and misleading actions were eliminated. Simplified navigation created a more intuitive communication flow.</p>
-      </div>
-      <div class="impact-card">
-        <h3>Clear communication</h3>
-        <p>Notifications, calls, and primary actions became immediately understandable. Users felt more in control and less reliant on external tools.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- REFLECTION -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">What I Learned</span>
-    <p>This project reminded me how much we can learn by putting ourselves in the users’ shoes. Empathy helped us uncover friction that analytics alone couldn’t show, especially for older users who needed clearer and more explicit interactions. It also reinforced something I value in my design approach: simplicity and clarity often matter more than following trends. And the earlier we test our ideas, the more we can learn, adapt, and improve the final experience.</p>
-  </div>
-</section>
-
-<footer>
-  <span class="footer-copy">© 2026 Elena Romelli. Designed with intention.</span>
-  <span class="footer-note"><a href="index.html#work" style="color:var(--accent);text-decoration:none;font-family:'DM Mono',monospace;font-size:.65rem;letter-spacing:.1em;">← Back to all projects</a></span>
-</footer>
-
-<a href="#top" class="back-to-top" title="Back to top">↑</a>
-
-
-<script>
-  /* carousel scroll arrows */
-  document.querySelectorAll('.carousel-wrap').forEach(wrap => {
-    const track = wrap.querySelector('.image-grid');
-    const left = wrap.querySelector('.car-arrow.left');
-    const right = wrap.querySelector('.car-arrow.right');
-    if (!track || !left || !right) return;
-
-    function update(){
-      left.hidden = track.scrollLeft <= 4;
-      right.hidden = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-    }
-    left.addEventListener('click', () => track.scrollBy({ left: -track.clientWidth * 0.85, behavior: 'smooth' }));
-    right.addEventListener('click', () => track.scrollBy({ left: track.clientWidth * 0.85, behavior: 'smooth' }));
-    track.addEventListener('scroll', update);
-    window.addEventListener('resize', update);
-    update();
-  });
-</script>
-
-<script>
-  /* colored cursor dot */
-  const dot = document.createElement("div");
-  dot.id = "cursor-dot";
-  document.body.appendChild(dot);
-  window.addEventListener("mousemove", e => {
-    dot.style.left = e.clientX + "px";
-    dot.style.top = e.clientY + "px";
-  });
-  document.querySelectorAll("a, button, .project-row, .skill-pill, .value-card, .swatch").forEach(el => {
-    el.addEventListener("mouseenter", () => dot.classList.add("hover"));
-    el.addEventListener("mouseleave", () => dot.classList.remove("hover"));
-  });
-</script>
+<figure class="cover wrap"><div class="im" style="--c:#d6dcff"><img src="images/Medicaltech_Cover.png" alt="Medicaltech app redesign" onerror="this.remove()"></div><figcaption><span class="lbl">Medicaltech, design sprint</span><span class="lbl">Cover</span></figcaption></figure>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Overview</span></div><div class="body"><h2>A five-day sprint on clarity</h2><p>Medicaltech is a 5-day design sprint focused on improving the usability of a telemedicine mobile app and introducing video appointment booking. Working in a team of six, we applied the design thinking process to identify key usability issues and redesign the experience around clarity and accessibility. The result is a streamlined platform where patients can track measurements, request prescriptions, book video visits, and communicate with doctors in one simple flow.</p></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">The problem</span></div><div class="body"><h2>Telemedicine wasn't working for elderly users</h2><p>The app had all the necessary features such as measurements, prescriptions, messaging, and video calls, but users over 60 struggled to complete basic tasks. Buttons were hard to find, labels were unclear, and key actions like starting a video call caused confusion.</p><p>As a result, many users preferred calling or messaging their doctor directly. The issue wasn't missing functionality, it was poor usability and misalignment with users' needs.</p></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Research</span></div><div class="body"><h2>Observing real users</h2><p>Together with my teammates, I ran usability tests with four elderly participants using their own medical devices. During think-aloud sessions, we observed how they tried to log in, add measurements, and contact their doctor.</p><p>We identified key insights that helped us redesign and refine the telemedicine solution:</p><ul><li>The "+" button did not clearly communicate that it could be used to add a new measurement.</li><li>The video call button set the wrong expectation, since users thought it would instantly start a call.</li><li>The login button was sometimes hidden behind the keyboard, blocking access.</li><li>When tasks became frustrating, participants fell back on calling, WhatsApp, or email instead of the app.</li></ul><p>This raised an important question:</p><div class="hmw" data-doodle><span class="pen" style="--de:.2s">the question</span><p>How could we make the app feel as <em>natural<svg class="und a" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16C40 9 78 21 122 14S210 7 248 13 290 15 296 11"/></svg><svg class="und b" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M34 24C90 18 160 25 214 20S270 18 284 21"/></svg></em> as sending a message on WhatsApp?</p></div></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Strategy</span></div><div class="body"><h2>Designing for clarity</h2><p>We focused on simplifying the navigation and aligning the interface with familiar mental models. Instead of floating action buttons or hidden gestures, we prioritized clear labels, explicit actions, and a communication-first flow.</p></div><div class="grid full" style="--n:3"><figure><img src="images/medicaltech_userflow1.webp" alt="User flow, part 1" loading="lazy"></figure><figure><img src="images/medicaltech_userflow2.webp" alt="User flow, part 2" loading="lazy"></figure><figure><img src="images/medicaltech_userflow3.webp" alt="User flow, part 3" loading="lazy"></figure></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">The outcome</span></div><div class="body"><h2>A simpler, more intuitive experience</h2><ul><li>The app now has only two clear sections: Measurements and Communication, because users only needed two core actions.</li><li>Every action became explicit, reducing hesitation and errors. The floating action button was replaced with labeled buttons and clear call-to-action areas.</li><li>The video appointment flow became step-by-step: select doctor, choose date/time, confirm, receive clear notifications.</li></ul></div><div class="grid shots full" style="--n:3"><figure><img src="images/medicaltech_homepage.webp" alt="Redesigned homepage" loading="lazy"></figure><figure><img src="images/medicaltech_addmeasure.webp" alt="Add measurement, step 1" loading="lazy"></figure><figure><img src="images/medicaltech_addmeasure2.webp" alt="Add measurement, step 2" loading="lazy"></figure><figure><img src="images/medicaltech_prescription.webp" alt="Prescription flow" loading="lazy"></figure><figure><img src="images/medicaltech_bookappointment.webp" alt="Book appointment, step 1" loading="lazy"></figure><figure><img src="images/medicaltech_bookappointment_calendar.webp" alt="Book appointment, calendar" loading="lazy"></figure></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Impact</span></div><div class="body"><h2>From findings to fixes</h2><p>Each change in the redesign answers a problem we observed in the usability tests.</p><div class="cards"><div><h3>The “+” button was ambiguous</h3><p>The floating action button was replaced with labelled buttons, so adding a measurement is an explicit, visible action.</p></div><div><h3>Video calls set the wrong expectation</h3><p>Booking became a step-by-step flow: select a doctor, choose a date and time, confirm, and receive a clear notification.</p></div><div><h3>Users fell back on WhatsApp</h3><p>The app was reduced to two sections, Measurements and Communication, with a communication-first flow that mirrors the tools patients already use.</p></div></div></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">What I learned</span></div><div class="body"><h2>Empathy, then simplicity</h2><p>This project reminded me how much we can learn by putting ourselves in the users’ shoes. Watching people use the app helped us uncover friction that no feature list could show, especially for older users who needed clearer and more explicit interactions. It also reinforced something I value in my design approach: simplicity and clarity often matter more than following trends. And the earlier we test our ideas, the more we can learn, adapt, and improve the final experience.</p></div></section>
+<a class="next wrap" href="packaging.html"><span class="lbl">Next project</span><span class="tt">Hansaplast Kids <i aria-hidden="true">→</i></span></a>
+</main>
+<section class="band"><div class="wrap"><span class="lbl">Contact</span><h2>Have an idea?<br>Let's <em>talk.</em></h2><a class="ln-link" href="index.html#contact">Get in touch</a></div></section>
+<footer><div class="wrap"><span class="lbl">© 2026 Elena Romelli. Designed with intention, built with craft.</span><a class="lbl" href="index.html#work">← Back to all projects</a></div></footer>
+<script src="site.js"></script>
 </body>
 </html>

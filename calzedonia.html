@@ -1,310 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Calzedonia Redesign — Elena Romelli</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('er-theme')!=='night')document.documentElement.classList.add('lights')}catch(e){document.documentElement.classList.add('lights')}</script>
+<title>Calzedonia Redesign — Elena Romelli</title>
+<meta name="description" content="Calzedonia.com redesign: colour system, typography and new homepage modules for a global fashion e-commerce. Homepage live since June 2026, product page since September 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
-<body style="--proj:var(--c-calz)">
-
-<a href="#main-content" class="skip-link">Skip to content</a>
-
-<header class="nav">
-  <a href="index.html" class="logo">elena romelli<span>.</span></a>
-  <nav class="nav-links" id="nav-links">
-    <a href="index.html#work">Work</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#contact">Contact</a>
-  </nav>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="pencil" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="9" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="3"/></filter></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="logo" href="index.html">Elena Romelli</a>
+  <ul><li><a href="index.html#work" aria-current="page">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  <button class="clock" id="clock" type="button" aria-describedby="st"><span id="time">Verona</span><span class="st" id="st"></span></button>
+  <button class="moon" id="moon" type="button" aria-label="Switch to night mode"><svg class="mo" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.2A7.8 7.8 0 0 1 9.8 4.5a7.8 7.8 0 1 0 9.7 9.7z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+</div></nav>
+<main id="main">
+<header class="cs-hero wrap">
+  <a class="back lbl" href="index.html#work">← All work</a>
+  <div class="tags"><span class="lbl">Web design</span><span class="lbl">UI</span><span class="lbl">E-commerce</span></div>
+  <h1><span class="ln"><span>Calzedonia.com</span></span><span class="ln"><span><em>Redesign</em></span></span></h1>
+  <div class="rule"></div>
+  <div class="intro"><div class="subs"><p class="sub">Redesigning a global fashion e-commerce to improve conversion rate, visual identity, and user experience.</p></div><span class="note" data-doodle aria-hidden="true"><svg viewBox="0 0 70 54"><path class="ln" pathLength="1" d="M66 6C40 0 14 10 12 44" style="--de:.1s"/><path class="ln" pathLength="1" d="M22 36L12 46 4 34" style="--de:.75s;--du:.25s"/></svg><span class="pen" style="--de:.5s">live since June 2026</span></span></div>
+  <dl class="meta"><div><dt>Timeline</dt><dd>2026 – ongoing</dd></div><div><dt>Team</dt><dd>Head of E-Commerce, UX &amp; CRO Manager, UI Specialists, Frontend</dd></div><div><dt>My role</dt><dd>UI Specialist: colour system, typography, homepage modules, product page, mockups</dd></div><div><dt>Status</dt><dd>Restyle, homepage and product page live</dd></div></dl>
 </header>
-
-<!-- INTRO -->
-<section class="project-intro" id="main-content">
-  <div class="project-container">
-    <a href="index.html#work" class="back-button">← Back to Work</a>
-    <div class="small-label">Web Design · UI · E-commerce</div>
-    <h1 class="project-h1">Calzedonia.com<br>Redesign</h1>
-    <p class="project-subtitle">Redesigning a global fashion e-commerce to improve conversion rate, visual identity, and user experience.</p>
-    <!--<p class="project-subtitle">A live project — homepage went live June 2026.</p>-->
-    <div class="divider"></div>
-    <div class="project-meta">
-      <div><span class="meta-label">Timeline</span><p>2026 – ongoing</p></div>
-      <div><span class="meta-label">Team</span><p>Head of E-Commerce, UX & CRO Manager, UI Specialists, Frontend</p></div>
-      <div><span class="meta-label">My Role</span><p>UI Specialist, visual design, colour system, typography, mockups, UX/UI design</p></div>
-      <div><span class="meta-label">Status</span><p>Restyle and Homepage live</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTEXT -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Context</span>
-    <h2>A global brand with a site that wasn't keeping up</h2>
-    <p>Calzedonia is a global fashion brand, with a strong physical retail presence and a growing e-commerce. The existing website had an outdated visual language, fragmented navigation, and navigation flows that created unnecessary friction.</p>
-    <p>The redesign was a strategic response, not just a visual refresh, but a structured effort to close the gap between Calzedonia's brand positioning and its digital experience.</p>
-  </div>
-</section>
-
-<!-- PROBLEMS -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">The Problem</span>
-    <h2>Things holding the site back</h2>
-
-    <div class="about-values" style="margin-top:1.5rem;">
-      <!--<div class="value-card">
-        <h3>Navigation</h3>
-        <p>Outdated structure that didn't reflect how users actually browse, especially for products with multiple categorisations.</p>
-      </div>-->
-      <div class="value-card">
-        <h3>Out of date visual identity and missing engagement</h3>
-        <!--<p>The layout didn't reflect the brand's current market positioning, Calzedonia couldn't be perceived as a category expert.</p>-->
-      </div>
-      <!--<div class="value-card">
-        <h3>Engagement</h3>
-        <p>The current experience lacks personalized, behavior-driven content and engaging UI patterns that keep users engaged and guide them toward conversion.</p>
-      </div>-->
-      <div class="value-card">
-        <h3>Frontend bugs and code issues</h3>
-        <!--<p>Code issues impacting the frontend experience, creating frustration and silent drop-offs.</p>-->
-      </div>
-      <div class="value-card">
-        <h3>Below-market conversion rate</h3>
-        <!--<p>The site's conversion rate was sitting below the retail industry average, a clear signal that the experience needed work.</p>-->
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COLOUR -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Colour System</span>
-    <h2>From loud to refined</h2>
-    <p>The existing palette mixed warm pinks, greens, and teals, a combination that felt uncoordinated and didn't support the elevated brand positioning Calzedonia is moving towards.</p>
-
-    <p style="margin-top:1rem; font-family:'DM Mono',monospace; font-size:.68rem; color:var(--accent); letter-spacing:.12em; text-transform:uppercase;">Before</p>
-    <div class="palette-row" style="margin-top:.5rem;">
-      <div class="swatch" style="background:#F2EDED;">#F2EDED</div>
-      <div class="swatch" style="background:#A56587;" class="light-text">#A56587</div>
-      <div class="swatch" style="background:#7CA590;" class="light-text">#7CA590</div>
-      <div class="swatch" style="background:#8CCA90;">#8CCA90</div>
-      <div class="swatch" style="background:#41C2BA;" class="light-text">#41C2BA</div>
-    </div>
-
-    <p>The new palette is a step towards an elegant neutral culture, warm whites, stone greys, near-blacks. It lets the photography and product do the talking, instead of competing with the UI chrome.</p>
-    <p>A set of warm accent tones (White Chocolate, Champagne, Dust Storm) was added for editorial modules.</p>
-
-    <p style="margin-top:1.5rem; font-family:'DM Mono',monospace; font-size:.68rem; color:var(--accent); letter-spacing:.12em; text-transform:uppercase;">After — Neutral scale</p>
-    <div class="palette-row" style="margin-top:.5rem;">
-      <div class="swatch" style="background:#F5F5F0;">#F5F5F0</div>
-      <div class="swatch" style="background:#E8E8E3;">#E8E8E3</div>
-      <div class="swatch" style="background:#D4D4CF;">#D4D4CF</div>
-      <div class="swatch" style="background:#A0A09B; color:rgba(255,255,255,.4);">#A0A09B</div>
-      <div class="swatch" style="background:#6B6B67; color:rgba(255,255,255,.5);">#6B6B67</div>
-      <div class="swatch" style="background:#3A3A37; color:rgba(255,255,255,.5);">#3A3A37</div>
-      <div class="swatch" style="background:#1C1C1A; color:rgba(255,255,255,.4);">#1C1C1A</div>
-    </div>
-
-      <p style="margin-top:1.5rem; font-family:'DM Mono',monospace; font-size:.68rem; color:var(--accent); letter-spacing:.12em; text-transform:uppercase;">After — Nude scale</p>
-    <div class="palette-row" style="margin-top:.5rem;">
-      <div class="swatch" style="background:#ECE6DD;">#ECE6DD</div>
-      <div class="swatch" style="background:#E7DED3;">#E7DED3</div>
-      <div class="swatch" style="background:#DECBC1;">#DECBC1</div>
-      <div class="swatch" style="background:#E4C8B6;">#E4C8B6</div>
-      <div class="swatch" style="background:#E0BBA5;">#E0BBA5</div>
-      <div class="swatch" style="background:#CCA492;">#CCA492</div>
-    </div>
-  </div>
-</section>
-
-<!-- TYPOGRAPHY -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Typography</span>
-    <h2>One deliberate switch</h2>
-    <p>The existing display typeface (Spezia Extended) required a paid licence, introduced inconsistencies across devices, and carried a slightly editorial-heavy tone that was working against clarity. We moved to Helvetica Neue.</p>
-
-    <div class="font-compare">
-      <div class="font-cell">
-        <span class="font-label">Before — Spezia Extended</span>
-        <p class="font-reason">Expressive, editorial, but inconsistent rendering across browsers, licence costs, and reduced readability at small sizes.</p>
-      </div>
-      <div class="font-cell">
-        <span class="font-label">After — Helvetica Neue Light</span>
-        <p class="font-reason">Clean, universally rendered, zero licence costs. Improves readability and accessibility, and gives the brand a more modern, competitive feel.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BEFORE / AFTER -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Before & After</span>
-    <h2>Module by module — the first wave</h2>
-    <div class="nda-note">Screenshots from the public live site · calzedonia.com</div>
-
-    <p>The homepage was redesigned introducing the new colour system, typography, and an editorial refresh of the homepage modules.</p>
-    <p>The new modules were designed to make product navigation and discovery easier and more intuitive. They put more focus on product images, making it easier for users to see the products and their details. New features, such as price and text hotspots on images, were introduced, along with an interactive product filmstrip that lets users filter products by color directly from the homepage.</p> <p>The price and discount UI was also improved to make this information clearer and easier to notice. Overall, the UI and visual design were simplified to create a cleaner, more elegant, and engaging experience. Data already shows that the new version is more engaging than the previous one.</p>
-    <p></p>
-  </div>
-
-  
-  <div class="project-container">
-    <h3>Hero banner</h3>
-        <div class="image-grid image-grid--2 ba-pair-grid">
-        <div class="ba-item">
-          <img src="images/Hero_OLD.jpg" alt="Hero banner before">
-          <span class="ba-tag">Before</span>
-        </div>
-        <div class="ba-item">
-          <img src="images/Hero_NEW.jpg" alt="Hero banner after">
-          <span class="ba-tag ba-tag--new">After</span>
-        </div>
-      </div>
-  </div>
-
-  <div class="project-container">
-    <h3>Colour filter filmstrip</h3>
-        <div class="image-grid image-grid--2 ba-pair-grid">
-        <div class="ba-item">
-          <img src="images/Color_OLD.png" alt="Colour filter before">
-          <span class="ba-tag">Before</span>
-        </div>
-        <div class="ba-item">
-          <img src="images/Color_NEW.png" alt="Colour filter after">
-          <span class="ba-tag ba-tag--new">After</span>
-        </div>
-      </div>
-  </div>
-
-  <div class="project-container">
-    <h3>Product highlight</h3>
-        <div class="image-grid image-grid--2 ba-pair-grid">
-        <div class="ba-item">
-          <img src="images/Product_OLD.png" alt="Price and discount UI before">
-          <span class="ba-tag">Before</span>
-        </div>
-        <div class="ba-item">
-          <img src="images/Product_NEW.png" alt="Price and discount UI after">
-          <span class="ba-tag ba-tag--new">After</span>
-        </div>
-      </div>
-  </div>
-  
-
-  <!--<div class="ba-grid" style="margin:2px 0 0;">
-    <div class="ba-cell" style="aspect-ratio:16/9;">
-      <span class="ba-label">Before · Desktop</span>
-      <img src="images/calzedonia_before_desktop.jpg" alt="Calzedonia homepage before — desktop">
-    </div>
-    <div class="ba-cell" style="aspect-ratio:16/9;">
-      <span class="ba-label new">After · Desktop</span>
-      <img src="images/calzedonia_after_desktop.jpg" alt="Calzedonia homepage after — desktop">
-    </div>
-  </div>
-
-  <div class="project-container" style="padding-top:2.5rem;">
-    <h2>Product page — the second wave</h2>
-    <p>The product detail page (PDP) was redesigned to support a larger, multi-image editorial grid on desktop — replacing the small thumbnail rail with a full-height immersive layout. On mobile, the new design clarifies the purchase action and introduces "Acquista il look" cross-sell logic.</p>
-  </div>
-
-  <div class="ba-grid" style="margin:2px 0 0;">
-    <div class="ba-cell">
-      <span class="ba-label">Before · PDP Mobile</span>
-      <img src="images/calzedonia_pdp_before_mobile.jpg" alt="PDP before mobile">
-    </div>
-    <div class="ba-cell">
-      <span class="ba-label new">After · PDP Mobile</span>
-      <img src="images/calzedonia_pdp_after_mobile.jpg" alt="PDP after mobile">
-    </div>
-  </div>-->
-</section>
-
-<!-- IMPACT -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Impact</span>
-    <h2>Designed to move the needle</h2>
-    <p>The redesign was built around a measurable goal: improving user engagement and overall improving conversion rate on a site that was underperforming against retail market benchmarks. The design decisions, like palette, typography, layout hierarchy, editorial photography, were all oriented towards reducing friction and building a modern and elegant visual identity.</p>
-
-    <div class="stat-row">
-      <div class="stat-pill">
-        <span class="stat-num">Live</span>
-        <span class="stat-desc">Homepage · June 2026</span>
-      </div>
-      <div class="stat-pill">
-        <span class="stat-num">+CR</span>
-        <span class="stat-desc">Target: retail market average</span>
-      </div>
-      <div class="stat-pill">
-        <span class="stat-num">2026→</span>
-        <span class="stat-desc">Upcoming project</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TIMELINE -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">Roadmap</span>
-    <h2>A phased rollout</h2>
-    <p>The redesign is structured in waves to allow for testing and iteration between releases, rather than a single big-bang launch. Every element was tested, improved and re-tested in the month before the launch, in order to reduce bugs and errors.</p>
-
-    <div class="timeline" style="margin-top:2rem;">
-      <div class="timeline-item">
-        <span class="timeline-date">April 2026</span>
-        <div class="timeline-title">New e-commerce shooting · New style, font & colours</div>
-        <p class="timeline-desc">Photography refresh and full visual system definition: palette, typography, component language.</p>
-      </div>
-      <div class="timeline-item">
-        <span class="timeline-date">June 2026 — Live ✓</span>
-        <div class="timeline-title">Homepage and Restyle</div>
-        <p class="timeline-desc">New homepage modules, editorial layout, full colour system rollout. Live on calzedonia.com.</p>
-      </div>
-      <div class="timeline-item">
-        <span class="timeline-date">September 2026 and entire 2027</span>
-        <div class="timeline-title">New projects</div>
-        <p class="timeline-desc">Other pages of the website and app will also be redesigned and restructured to improve the overall digital experience.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- REFLECTION -->
-<section class="project-section">
-  <div class="project-container">
-    <span class="small-label">What I Learned</span>
-    <h2>Beyond the Design</h2>
-    <p>This project reminded me that design is rarely a solo process. Working with different teams and specialists, each with their own goals, expertise, and perspective, pushed me to communicate ideas clearly, challenge decisions, and find the right balance between different needs.</p> <p>It also strengthened the way I approach design at scale. Balancing creativity with data, business goals, user needs, and technical constraints meant looking beyond individual screens and thinking about the experience as a whole. It was a valuable reminder that the strongest design outcomes often come from collaboration, iteration, and being open to different perspectives.</p>
-  </div>
-</section>
-
-<footer>
-  <span class="footer-copy">© 2026 Elena Romelli. Designed with intention.</span>
-  <span class="footer-note"><a href="index.html#work" style="color:var(--accent);text-decoration:none;font-family:'DM Mono',monospace;font-size:.65rem;letter-spacing:.1em;">← Back to all projects</a></span>
-</footer>
-
-<a href="#top" class="back-to-top" title="Back to top">↑</a>
-
-
-<script>
-  /* colored cursor dot */
-  const dot = document.createElement("div");
-  dot.id = "cursor-dot";
-  document.body.appendChild(dot);
-  window.addEventListener("mousemove", e => {
-    dot.style.left = e.clientX + "px";
-    dot.style.top = e.clientY + "px";
-  });
-  document.querySelectorAll("a, button, .project-row, .skill-pill, .value-card, .swatch").forEach(el => {
-    el.addEventListener("mouseenter", () => dot.classList.add("hover"));
-    el.addEventListener("mouseleave", () => dot.classList.remove("hover"));
-  });
-</script>
+<figure class="cover wrap"><div class="im" style="--c:#ffd6dc"><img src="images/Calzedonia.png" alt="Calzedonia.com redesign" onerror="this.remove()"></div><figcaption><span class="lbl">Calzedonia.com, 2026</span><span class="lbl">Cover</span></figcaption></figure>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Context</span></div><div class="body"><h2>A global brand with a site that wasn't keeping up</h2><p>Calzedonia is a global fashion brand, with a strong physical retail presence and a growing e-commerce. The existing website had an outdated visual language, fragmented navigation and user flows that created unnecessary friction.</p><p>The redesign was a strategic response rather than a visual refresh: a structured effort to close the gap between Calzedonia's brand positioning and its digital experience.</p></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">The problem</span></div><div class="body"><h2>Where the site needed to grow</h2><ul><li><strong>A visual identity to bring up to date</strong>, so the site could reflect the brand as it is today and engage users more</li><li><strong>An experience that needed to feel more reliable</strong> and consistent across devices</li><li><strong>A clear business goal:</strong> bringing conversion in line with retail benchmarks</li></ul></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Colour system</span></div><div class="body"><h2>From loud to refined</h2><p>The existing palette mixed warm pinks, greens and teals, a combination that felt uncoordinated and didn't support the elevated brand positioning Calzedonia is moving towards.</p><span class="lbl pal-h">Before</span><div class="palette"><div class="sw" style="background:#F2EDED">#F2EDED</div><div class="sw dk" style="background:#A56587">#A56587</div><div class="sw dk" style="background:#7CA590">#7CA590</div><div class="sw" style="background:#8CCA90">#8CCA90</div><div class="sw dk" style="background:#41C2BA">#41C2BA</div></div><p style="margin-top:28px">The new palette moves towards an elegant, neutral register: warm whites, stone greys and near-blacks. It lets photography and product do the talking, instead of competing with the interface.</p><p>A set of warm accent tones (White Chocolate, Champagne, Dust Storm) was added for editorial modules.</p><span class="lbl pal-h">After · Neutral scale</span><div class="palette"><div class="sw" style="background:#F5F5F0">#F5F5F0</div><div class="sw" style="background:#E8E8E3">#E8E8E3</div><div class="sw" style="background:#D4D4CF">#D4D4CF</div><div class="sw dk" style="background:#A0A09B">#A0A09B</div><div class="sw dk" style="background:#6B6B67">#6B6B67</div><div class="sw dk" style="background:#3A3A37">#3A3A37</div><div class="sw dk" style="background:#1C1C1A">#1C1C1A</div></div><span class="lbl pal-h">After · Nude scale</span><div class="palette"><div class="sw" style="background:#ECE6DD">#ECE6DD</div><div class="sw" style="background:#E7DED3">#E7DED3</div><div class="sw" style="background:#DECBC1">#DECBC1</div><div class="sw" style="background:#E4C8B6">#E4C8B6</div><div class="sw" style="background:#E0BBA5">#E0BBA5</div><div class="sw" style="background:#CCA492">#CCA492</div></div></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Typography</span></div><div class="body"><h2>One deliberate switch</h2><p>The existing display typeface (Spezia Extended) required a paid licence, introduced inconsistencies across devices, and carried an editorial-heavy tone that worked against clarity. We moved to Helvetica Neue Light.</p><div class="pair"><div><span class="lbl">Before · Spezia Extended</span><span class="smp old" aria-hidden="true">Aa Bb</span><p>Expressive, editorial, but inconsistent rendering across browsers, licence costs, and reduced readability at small sizes.</p></div><div><span class="lbl">After · Helvetica Neue Light</span><span class="smp new" aria-hidden="true">Aa Bb</span><p>Neutral and highly legible, even at small sizes. It removes the licence and consistency issues of the old typeface and gives the brand a more modern, competitive feel.</p></div></div></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Before &amp; after</span></div><div class="body"><h2>Module by module, the first wave</h2><span class="lbl src">Screenshots from the public live site · calzedonia.com</span><p>The homepage was the first page to receive the new colour system, the new typography and an editorial refresh of its modules.</p><p>The new modules make product discovery easier and more intuitive, putting the focus on product images and their details. We introduced price and text hotspots on images, and an interactive filmstrip that lets users filter products by colour directly from the homepage.</p><p>The price and discount UI was redesigned so that this information is clearer and easier to notice. Overall, the interface was simplified to create a cleaner, more elegant and more engaging experience.</p></div><div class="full"><div class="ba-h"><h3>Hero banner</h3></div><div class="ba"><figure><img src="images/Hero_OLD.jpg" alt="Hero banner before" loading="lazy"><span class="tag">Before</span></figure><figure><img src="images/Hero_NEW.jpg" alt="Hero banner after" loading="lazy"><span class="tag new">After</span></figure></div><div class="ba-h"><h3>Colour filter filmstrip</h3></div><div class="ba"><figure><img src="images/Color_OLD.png" alt="Colour filter before" loading="lazy"><span class="tag">Before</span></figure><figure><img src="images/Color_NEW.png" alt="Colour filter after" loading="lazy"><span class="tag new">After</span></figure></div><div class="ba-h"><h3>Product highlight</h3></div><div class="ba"><figure><img src="images/Product_OLD.png" alt="Price and discount UI before" loading="lazy"><span class="tag">Before</span></figure><figure><img src="images/Product_NEW.png" alt="Price and discount UI after" loading="lazy"><span class="tag new">After</span></figure></div></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Product page</span></div><div class="body"><h2>The second wave: a new product page</h2><p>After the homepage, I worked on the redesign of the product detail page (PDP), the page where the purchase decision happens. Live since September 2026, it applies the new visual system and rethinks how product information is organised and presented.</p><ul><li><strong>Everything essential in view:</strong> on mobile, colour, name, price, promotions and the add-to-cart button all fit in the first screen. On desktop, a sticky right column keeps them visible while users scroll through the product images.</li><li><strong>A guide, like in store:</strong> a new features module walks users through the product's characteristics in detail, the way a sales assistant would in a shop.</li><li><strong>Shop the look:</strong> users can now buy the complete outfit directly from the product page.</li><li><strong>A cleaner visual language:</strong> Helvetica Neue and the neutral palette, colour swatches that show the actual shade of the product instead of generic dots, and lighter badges for new items and promotions.</li></ul><p>Compared with the previous version, the new PDP has brought <strong>more sessions</strong> and a <strong>lower bounce rate</strong>.</p></div><div class="full"><div class="ba-h"><h3>Product detail page</h3></div><div class="ba phone"><figure><img src="images/PDP_OLD.png" alt="Product detail page before the redesign" loading="lazy"><span class="tag">Before</span></figure><figure><img src="images/PDP_NEW.png" alt="Product detail page after the redesign" loading="lazy"><span class="tag new">After</span></figure></div></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Impact</span></div><div class="body"><h2>Designed to move the needle</h2><p>The redesign was built around a measurable goal: increasing engagement and bringing the conversion rate in line with retail market benchmarks. Every design decision, from palette and typography to layout hierarchy and editorial photography, was aimed at reducing friction and building a modern, elegant identity.</p><p>The first results are positive: the new homepage is more engaging than the previous one, and the new product page has brought more sessions and a lower bounce rate. Detailed figures are confidential, but these are the outcomes the redesign is designed to move:</p><ul><li><strong>Conversion rate</strong>, measured against retail benchmarks</li><li><strong>Engagement with the new homepage modules</strong>: hotspots, colour filmstrip, product highlights</li><li><strong>Product discovery</strong>: how easily users get from the homepage to the products they want</li></ul></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">Roadmap</span></div><div class="body"><h2>A phased rollout</h2><p>The redesign is structured in waves to allow for testing and iteration between releases, rather than a single big-bang launch. Every element was tested, improved and re-tested in the month before the launch, in order to reduce bugs and errors.</p><ul class="tl"><li><span class="lbl">April 2026</span><div><strong>New e-commerce shooting · New style, font &amp; colours</strong><span class="d">Photography refresh and full visual system definition: palette, typography, component language.</span></div></li><li><span class="lbl">June 2026<b>Live</b></span><div><strong>Homepage and Restyle</strong><span class="d">New homepage modules, editorial layout, full colour system rollout. Live on calzedonia.com.</span></div></li><li><span class="lbl">September 2026<b>Live</b></span><div><strong>Product page</strong><span class="d">New product detail page, live on calzedonia.com. More sessions and a lower bounce rate than the previous version.</span></div></li><li><span class="lbl">2027</span><div><strong>Next waves</strong><span class="d">Other pages of the website and the app will be redesigned and restructured to improve the overall digital experience.</span></div></li></ul></div></section>
+<section class="cs wrap rv"><div class="side"><span class="lbl">What I learned</span></div><div class="body"><h2>Beyond the design</h2><p>Working alongside the Head of E-Commerce, the UX &amp; CRO Manager and the frontend team meant that every visual choice had to answer to a business goal and a technical constraint, not just to taste. I learned to defend design decisions with reasons that each of them could act on.</p><p>The month of testing before launch also changed how I see "finished" work: much of the quality of a live product comes from the rounds of fixing and re-testing that happen after the mockups are approved.</p></div></section>
+<a class="next wrap" href="waste-sorting.html"><span class="lbl">Next project</span><span class="tt">Waste Sorting <i aria-hidden="true">→</i></span></a>
+</main>
+<section class="band"><div class="wrap"><span class="lbl">Contact</span><h2>Have an idea?<br>Let's <em>talk.</em></h2><a class="ln-link" href="index.html#contact">Get in touch</a></div></section>
+<footer><div class="wrap"><span class="lbl">© 2026 Elena Romelli. Designed with intention, built with craft.</span><a class="lbl" href="index.html#work">← Back to all projects</a></div></footer>
+<script src="site.js"></script>
 </body>
 </html>
